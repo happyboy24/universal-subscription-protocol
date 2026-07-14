@@ -1,0 +1,10 @@
+{
+  "name": "universal-subscription-protocol",
+  "version": "1.0.0",
+  "description": "On-chain recurring payments protocol for ERC20 tokens and ETH",
+  "license": "MIT",
+  "devDependencies": {
+    "hardhat": "^2.22.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0"
+  }
+}
